@@ -1,0 +1,5 @@
+certifi
+pydub
+shazamio
+streamlit
+yt-dlp
